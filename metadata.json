@@ -1,0 +1,10 @@
+{
+  "name": "BioPlan AI - Soạn Giáo Án Sinh Học",
+  "description": "Ứng dụng AI hỗ trợ giáo viên Sinh học soạn giáo án tự động theo chương trình GDPT 2018 và chuẩn SWLO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "AI-powered lesson planning",
+    "GDPT 2018 & SWLO compliance",
+    "Markdown export"
+  ]
+}
